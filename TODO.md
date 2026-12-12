@@ -5,39 +5,42 @@
 ## Done
 - Control-plane snapshot of `image-pipeline` v3.2.0 pushed and merged (PR #1).
 - Four feature SPECs merged to main (PRs #2–#5).
-- Root TODO.md created and committed.
-- HELP.md and PHRASE_ROUTES.md expanded with near-miss verbs, YouTube decision tree, and recoverable queue stubs (this commit).
+- Root TODO.md created.
+- HELP.md and PHRASE_ROUTES.md expanded (near-miss + YouTube tree).
+- Full verb table written into PHRASE_ROUTES.md.
+- Real queue recovery path documented in `skills/image-pipeline/QUEUE_RECOVERY.md`.
+- Skeleton feature stubs opened for remaining TODO items (coalmine flip, full module coverage / DNA tightening).
 
-## Active (this branch)
-- Dummy-proof quickstart + verb table (in progress, files updated).
-- Recoverable work-queue verbs and pointers (stubbed in HELP).
+## Active
+- Full verb table (done this commit).
+- Real recovery path (documented, CLI wrapper still optional).
 
 ## Still Need To Do
-- Full verb table covering remaining modules.
-- Implement actual queue recovery scripts or documented recovery paths beyond the stub.
-- Tighten structured bidirectional pointers.
-- Decide and document the coalmine vs smokeshow flip.
-- Open-spec skill expansion.
+- Optional thin CLI for queue recovery (`scripts/queue_recover.py`).
+- Coalmine flip decision record (stub exists).
+- Full module coverage audit against the verb table (stub exists).
+- Open-spec expansion (parked per request).
 
 ## Needs Sign-off
-- Which near-miss phrases must always surface help.
-- Priority order of remaining modules.
-- Whether queue recovery lives inside the skill or as a separate top-level tool.
+- Near-miss phrase set completeness.
+- Coalmine vs smokeshow flip.
+- Whether the queue recovery CLI is required or the markdown path is sufficient.
 
 ## Blocker
-- None. Composio GitHub connector active.
+- None.
 
 ## Parked
+- Open-spec skill expansion (explicitly deferred).
 - Full binary/plate archive push.
-- Live coalmine activation.
+- Live coalmine activation until decision record is signed.
 - Grok Bot wake-ups unless explicitly named.
 
 ## Priorities
-1. Dummy-proof quickstart + verb table (this branch — files updated).
-2. Recoverable work-queue verbs and pointers (stubbed, needs real recovery path).
-3. Open-spec skill expansion.
-4. Coalmine flip decision.
-5. Full module coverage and DNA 3-tier tightening.
+1. Full verb table + real recovery path (done this commit).
+2. Coalmine flip decision (stub opened).
+3. Full module coverage and DNA 3-tier tightening (stub opened).
+4. Optional queue recovery CLI.
+5. Open-spec expansion (parked).
 
 ---
 *Update this file on every meaningful commit. Other agents: read this first.*
