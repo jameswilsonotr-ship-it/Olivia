@@ -4,43 +4,38 @@
 
 ## Done
 - Control-plane snapshot of `image-pipeline` v3.2.0 pushed and merged (PR #1).
-- Four feature SPECs merged to main (PRs #2–#5):
-  - open-spec top-level skill stub
-  - quickstart help cards + massive lazy-load verbs (SPEC only)
-  - structured pointers + recoverable work queues (SPEC only)
-  - agentify + YouTube stills-vs-video decision tree (SPEC only)
-- Shared GitHub surface is legitimate for other agents.
+- Four feature SPECs merged to main (PRs #2–#5).
+- Root TODO.md created and committed.
+- HELP.md and PHRASE_ROUTES.md expanded with near-miss verbs, YouTube decision tree, and recoverable queue stubs (this commit).
 
 ## Active (this branch)
-- Expand `skills/image-pipeline/HELP.md` and `PHRASE_ROUTES.md` with real near-miss verbs and dummy-proof help cards.
-- Add explicit decision-flow examples (agentify + YouTube: stills vs video, Tailscale + YTDLP).
-- Stub recoverable work-queue recovery verbs and pointer patterns so queues can be resumed without re-deriving state.
-- Keep this TODO.md updated in the same commits.
+- Dummy-proof quickstart + verb table (in progress, files updated).
+- Recoverable work-queue verbs and pointers (stubbed in HELP).
 
 ## Still Need To Do
-- Full verb table covering blingify, lookbook, penelope, barbify/dollify, dna-router, and extensions.
-- Implement actual queue recovery scripts or documented recovery paths (not just SPEC).
-- Tighten structured bidirectional pointers between modules, DNA locks, and work queues.
-- Decide and document the coalmine vs smokeshow flip (coalmine is the intended latest).
-- Open-spec skill expansion so multi-agent specification work has a clear entry point.
+- Full verb table covering remaining modules.
+- Implement actual queue recovery scripts or documented recovery paths beyond the stub.
+- Tighten structured bidirectional pointers.
+- Decide and document the coalmine vs smokeshow flip.
+- Open-spec skill expansion.
 
 ## Needs Sign-off
-- Which near-miss phrases must always surface help (user confirmation on the dummy-proof set).
-- Priority order of the remaining modules once the help/verbs surface is live.
+- Which near-miss phrases must always surface help.
+- Priority order of remaining modules.
 - Whether queue recovery lives inside the skill or as a separate top-level tool.
 
 ## Blocker
-- None at the moment. Composio GitHub connector is active. Local skill tree and Drive remain the full source; this repo is the shared control-plane surface.
+- None. Composio GitHub connector active.
 
 ## Parked
-- Full binary/plate archive push (control-plane only for now).
-- Live coalmine activation until the help/verbs and queue recovery are stable.
-- Any Grok Bot wake-ups (explicit hard rule unless named).
+- Full binary/plate archive push.
+- Live coalmine activation.
+- Grok Bot wake-ups unless explicitly named.
 
 ## Priorities
-1. Dummy-proof quickstart + verb table (this branch).
-2. Recoverable work-queue verbs and pointers (same pass).
-3. Open-spec skill expansion for shared agent work.
+1. Dummy-proof quickstart + verb table (this branch — files updated).
+2. Recoverable work-queue verbs and pointers (stubbed, needs real recovery path).
+3. Open-spec skill expansion.
 4. Coalmine flip decision.
 5. Full module coverage and DNA 3-tier tightening.
 

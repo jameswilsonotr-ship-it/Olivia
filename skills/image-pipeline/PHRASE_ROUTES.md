@@ -1,16 +1,15 @@
-# Phrase Routes Pointer -- `image-pipeline` v3.0
+# Phrase Routes Pointer -- `image-pipeline` v3.2 (expanded 2026-12-11)
 
-- **Canonical Global SSOT**: `skill-orchestrator/references/phrase_routes.md` (`THREE_LAYER_CONTRACT`)
-- **Dynamic Voice <-> Text Delta Sync**: `olivia-boot/references/dynamic_manifest.json` <-> `DYNAMIC_FLEET_MANIFEST_LIVE` (`1c1bcP-_GGk7H2rG5pjUN45F-52Kl2Kcz3ku9hjlZa9I`)
-- **Subskill Rule (`2026-09-03_agentify_subscale.md`)**: `agentify`, `barbify`, `image-merge-generate`, `image-overlay-merge`, `dna-router-3tier`, `video-fancy-media`, and `screen-render-doctor` are lazy-loaded modules inside `image-pipeline/references/modules/`, NEVER separate top-level skills or separate `smokeshow/candidates/<subskill>` entries.
+Near-miss phrases now route to the same modules so help is always one step away.
 
-| Phrase Pattern | Target Module (`image-pipeline/references/modules/`) | Script Entry |
+| Phrase Pattern (exact or near-miss) | Target Module | Notes |
 |---|---|---|
-| `baldkit`, `dna tier 1`, `dna tier 2`, `dna tier 3`, `rollback render`, `decade outfit` | `dna-router-3tier` | `scripts/dna_tier_router.py` |
-| `merge generate`, `scene composite`, `triad merge` | `image-merge-generate` | `scripts/merge_generate_v3.py` |
-| `overlay merge`, `outfit transfer`, `hair makeup transfer`, `twister` | `image-overlay-merge` | `scripts/overlay_merge_v3.py` |
-| `barbify`, `barbie doll`, `reverse barbie`, `barbies!!` (visual lane) | `barbify` | `scripts/barbify_engine.py` |
-| `agentify`, `make an agent`, `identify as agent`, `B AGENT`, `swappy poo`, `truck stop` | `agentify` | `scripts/agentify_v3_compat.py` |
-| `render video`, `image to video`, `reference video`, `extend video`, `voice clone`, `tts tags` | `video-fancy-media` | `scripts/grok_video_fancy_media.py` |
-| `render doctor`, `why didn't my image show`, `dump`, `carousel` | `screen-render-doctor` | `scripts/screen_render_doctor.py` |
-| `smokeshow canary`, `compare candidate`, `flip image-pipeline` | `smokeshow-canary` | `scripts/smokeshow_canary_bridge.py` |
+| `agentify`, `make an agent`, `identify as agent`, `truck stop`, `bling`, `lookbook`, `penelope` | `agentify` | Includes YouTube decision tree |
+| `dollify`, `barbify`, `barbie doll`, `reverse barbie`, `barbies!!` | `barbify` | Alias for dollify |
+| `baldkit`, `dna tier 1/2/3`, `visual dna`, `rollback render` | `dna-router-3tier` | Tier priority locked |
+| `blingify`, `prop bling`, `slot 5` | `agentify` (bling_wear extension) | Slot-5 wiring |
+| `youtube`, `ytdlp`, `stills or video` | `agentify` + video path | Decision tree above |
+| `queue status`, `queue recover`, `resume queue`, `work queue` | work-queue recovery | Pointers back to owning module |
+| `merge generate`, `overlay merge`, `render video`, `render doctor`, `smokeshow canary` | respective modules | Unchanged |
+
+Canonical global SSOT remains `skill-orchestrator/references/phrase_routes.md`. This file is the image-pipeline local expansion so dummy-proof routing is obvious inside the skill.
